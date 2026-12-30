@@ -1064,7 +1064,7 @@ function loadUsageAnalytics() {
         }
         
         // --- THE EXCLUSION FILTER ---
-        const excludeList = ['tortilla', 'triple sec', '3ple sec'];
+        const excludeList = ['torada', 'triple sec', '3ple sec'];
         
         function shouldInclude(brandName) {
             const nameLower = (brandName || '').toLowerCase();
