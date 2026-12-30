@@ -1,4 +1,4 @@
-document.getElementById('loc-display').innerText = currentLocation.replace('LP_', '');
+document.getElementById('loc-display').innerText = currentLocation.replace('LP_', '')
 document.getElementById('user-display').innerText = activeUser;
 
 const firebaseConfig = {
